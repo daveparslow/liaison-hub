@@ -14,9 +14,9 @@
     "watch": "turbo run watch"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "turbo": "^2.6.0",
-    "typescript": "5.9.2"
+    "prettier": "^3.7.3",
+    "turbo": "^2.6.1",
+    "typescript": "5.9.3"
   },
   "engines": {
     "node": ">=18"
